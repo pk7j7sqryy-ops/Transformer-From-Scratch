@@ -5,7 +5,7 @@
 
 
 使用 PyTorch 从零实现 Encoder–Decoder Transformer，并以英中翻译作为完整训练与推理任务。项目重点是把论文中的组件拆开实现、观察张量形状，并走通数据预处理、训练、评估和服务流程；分词器使用 Hugging Face Transformers 提供的预训练 tokenizer，模型主体由本项目代码实现。
-
+![[Transformer_decoder.drawio.png]]
 ## 项目结构
 
 ```text
